@@ -9,6 +9,7 @@ function adicionar() {
 
     if (amigos.includes(amigo.value)) {
         alert('Nome já adcionado!');
+        amigo.innerHTML = '';
         return;
     }
 
